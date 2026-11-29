@@ -1,0 +1,878 @@
+# Initialisation du dépôt — OpenG7 BioEnergy Lab
+
+## 1. Mission du travail
+
+Initialiser le dépôt `openg7-bioenergy-lab`, un nouveau laboratoire de recherche et développement de l'écosystème OpenG7 consacré aux systèmes énergétiques biomimétiques, aux machines physiques intelligentes et aux infrastructures énergétiques connectées.
+
+L'objectif immédiat n'est pas de construire une machine fonctionnelle.
+
+Nous souhaitons établir :
+
+- La structure initiale des fichiers et des dossiers.
+- La vision scientifique et technologique.
+- Les principes fondateurs.
+- Les hypothèses de recherche.
+- L'architecture conceptuelle.
+- Les protocoles expérimentaux envisagés.
+- Les exigences de sécurité.
+- Une feuille de route permettant de reprendre le projet ultérieurement.
+
+Le dépôt doit constituer une mémoire scientifique durable du projet.
+
+## 2. Identité du projet
+
+**Nom :** OpenG7 BioEnergy Lab
+
+**Repository :** `openg7-bioenergy-lab`
+
+**Description GitHub :**
+
+Research and development of biomimetic energy systems, intelligent physical machines, embedded control and connected energy infrastructure.
+
+**Signature :**
+
+From digital intelligence to physical intelligence.
+
+De l'intelligence numérique à l'intelligence physique.
+
+Utiliser l'image de couverture jointe comme élément d'identité visuelle du dépôt, si elle est disponible dans le contexte de travail.
+
+L'image représente une vision conceptuelle du laboratoire, et non une machine existante ou des performances expérimentalement démontrées.
+
+## 3. Origine de la réflexion scientifique
+
+Le projet trouve son origine dans une réflexion sur l'automatisme cardiaque.
+
+Le cœur biologique possède un système spécialisé capable de générer spontanément des impulsions électriques, de les transmettre et de coordonner leur transformation en travail mécanique.
+
+Le cerveau ne commande pas individuellement chaque battement. Le système nerveux participe principalement à la régulation du rythme cardiaque selon les besoins de l'organisme.
+
+Cette architecture biologique inspire plusieurs principes d'ingénierie :
+
+- Génération locale de signaux.
+- Autonomie fonctionnelle.
+- Coordination distribuée.
+- Régulation dynamique.
+- Adaptation aux ressources disponibles.
+- Observation continue.
+- Résilience.
+- Mécanismes de secours.
+- Supervision sans dépendance permanente à une intelligence centrale.
+
+Le laboratoire souhaite étudier comment ces principes peuvent inspirer la conception de machines physiques capables de transformer, réguler, stocker et distribuer de l'énergie.
+
+Il ne s'agit pas de reproduire littéralement un cœur biologique, mais d'en étudier les principes organisationnels et fonctionnels.
+
+## 4. Fondements scientifiques non négociables
+
+Le laboratoire doit respecter les lois physiques connues.
+
+Documenter explicitement :
+
+- La conservation de l'énergie.
+- Les lois de la thermodynamique.
+- L'induction électromagnétique.
+- Les pertes mécaniques.
+- Les pertes électriques.
+- Les pertes thermiques.
+- Le rendement énergétique.
+- La distinction entre puissance et énergie.
+- La distinction entre génération d'un signal électrique et production d'énergie utile.
+
+Le cœur biologique ne crée pas de l'énergie à partir de rien. Son fonctionnement dépend notamment de l'énergie chimique issue du métabolisme cellulaire.
+
+De la même manière, toute machine étudiée devra disposer d'une source d'énergie identifiable.
+
+Ne jamais présenter un oscillateur, un aimant permanent ou une boucle de rétroaction comme une source illimitée d'énergie.
+
+Le laboratoire ne poursuit pas la création d'une machine à mouvement perpétuel.
+
+Toute hypothèse devra pouvoir être testée, réfutée et documentée.
+
+## 5. Premier programme de recherche
+
+### OpenG7 BioEnergy Core V1
+
+**Nom de code : Digital Sinus Node**
+
+Ce premier programme étudiera la faisabilité d'un démonstrateur énergétique basse tension inspiré de l'autonomie fonctionnelle du cœur.
+
+La machine envisagée pourrait être capable de :
+
+- Recevoir une énergie externe.
+- Transformer cette énergie en électricité.
+- Générer des signaux locaux de régulation.
+- Conditionner l'énergie électrique produite.
+- Charger une batterie compatible.
+- Mesurer sa production et sa consommation.
+- Observer ses conditions de fonctionnement.
+- Détecter certaines anomalies.
+- Protéger ses composants.
+- Communiquer sa télémétrie.
+- Fonctionner localement sans dépendance permanente à un serveur central.
+
+Ce programme constitue une hypothèse de recherche, pas une technologie déjà validée.
+
+## 6. Architecture biomimétique conceptuelle
+
+Documenter les correspondances suivantes, en distinguant les analogies fonctionnelles des équivalences physiques réelles.
+
+| Système biologique | Inspiration technologique |
+|---|---|
+| Nœud sinusal | Générateur local de signaux de commande |
+| Nœud auriculoventriculaire | Synchronisation et régulation |
+| Faisceau de His | Transmission des signaux |
+| Fibres de Purkinje | Distribution coordonnée des commandes |
+| Muscle cardiaque | Actionneur ou mécanisme de transformation énergétique |
+| Système nerveux autonome | Supervision et adaptation |
+| Électrocardiogramme | Télémétrie temporelle |
+| Métabolisme cellulaire | Source énergétique |
+| Homéostasie | Boucles de régulation |
+| Centres rythmiques secondaires | Mécanismes de secours |
+
+Étudier notamment les limites de chacune de ces analogies.
+
+Un système biologique et une machine électromécanique n'obéissent pas nécessairement aux mêmes mécanismes de fonctionnement.
+
+## 7. Architecture énergétique de référence
+
+Documenter la chaîne énergétique conceptuelle suivante :
+
+```text
+SOURCE D'ÉNERGIE EXTERNE
+          │
+          ▼
+CONVERSION MÉCANIQUE OU DIRECTE
+          │
+          ▼
+GÉNÉRATION ÉLECTRIQUE
+          │
+          ▼
+REDRESSEMENT ET CONDITIONNEMENT
+          │
+          ▼
+CONTRÔLE DE CHARGE
+          │
+          ▼
+STOCKAGE ÉNERGÉTIQUE
+          │
+          ▼
+ALIMENTATION D'UNE CHARGE UTILE
+```
+
+En parallèle :
+
+```text
+CAPTEURS
+   │
+   ▼
+NŒUD SINUSAL NUMÉRIQUE
+   │
+   ├── Régulation locale
+   ├── Acquisition des mesures
+   ├── Diagnostic
+   ├── Protection
+   └── Télémétrie
+            │
+            ▼
+      PASSERELLE IoT
+            │
+            ▼
+      SUPERVISION OPENG7
+```
+
+Créer des diagrammes Mermaid dans la documentation lorsque pertinent.
+
+Distinguer graphiquement :
+
+- Les flux d'énergie.
+- Les flux de données.
+- Les signaux de commande.
+- Les mécanismes de protection.
+
+## 8. Sources énergétiques à étudier
+
+Préparer une documentation comparative des sources énergétiques envisageables :
+
+- Mouvement mécanique.
+- Vent.
+- Écoulement de l'eau.
+- Vibrations.
+- Énergie solaire.
+- Gradients thermiques.
+- Autres sources de récupération énergétique pertinentes.
+
+Pour chaque source, documenter les questions suivantes :
+
+- Quelle énergie est disponible ?
+- Comment peut-elle être captée ?
+- Comment peut-elle être transformée ?
+- Quelle puissance peut raisonnablement être envisagée ?
+- Quelles pertes doivent être considérées ?
+- Quelles contraintes mécaniques existent ?
+- Quels risques doivent être maîtrisés ?
+- Quels instruments seraient nécessaires pour mesurer les résultats ?
+
+Ne pas inventer de performances énergétiques.
+
+Les valeurs non encore étudiées doivent être explicitement identifiées comme inconnues.
+
+## 9. Nœud sinusal numérique
+
+Décrire le concept de Digital Sinus Node dans un document dédié.
+
+Ce composant représente une capacité locale de contrôle et de régulation.
+
+Ses responsabilités potentielles sont :
+
+- Générer des signaux temporels.
+- Synchroniser des opérations.
+- Observer les capteurs.
+- Évaluer les conditions de fonctionnement.
+- Réguler les paramètres autorisés.
+- Détecter les anomalies.
+- Déclencher des mécanismes de protection.
+- Communiquer l'état de la machine.
+- Maintenir un fonctionnement local lorsque la connexion réseau est indisponible.
+
+Étudier plusieurs approches possibles :
+
+- Oscillateur électronique.
+- Microcontrôleur.
+- Automate local.
+- Boucle de régulation déterministe.
+- Architecture événementielle embarquée.
+
+Ne pas choisir prématurément une architecture définitive.
+
+Une intelligence artificielle pourra éventuellement contribuer à l'analyse et à l'optimisation, mais ne devra pas remplacer les mécanismes de protection déterministes.
+
+Les fonctions critiques doivent rester indépendantes de la disponibilité d'un modèle IA ou d'un service cloud.
+
+## 10. Structure initiale du dépôt
+
+Créer une structure cohérente inspirée de celle-ci :
+
+```text
+openg7-bioenergy-lab/
+│
+├── README.md
+├── AGENTS.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── ROADMAP.md
+├── CHANGELOG.md
+├── .gitignore
+├── .editorconfig
+│
+├── assets/
+│   ├── branding/
+│   └── diagrams/
+│
+├── docs/
+│   ├── README.md
+│   ├── vision.md
+│   ├── mission.md
+│   ├── glossary.md
+│   ├── project-status.md
+│   ├── open-questions.md
+│   │
+│   ├── architecture/
+│   │   ├── README.md
+│   │   ├── system-overview.md
+│   │   ├── energy-flow.md
+│   │   ├── control-flow.md
+│   │   ├── digital-sinus-node.md
+│   │   ├── local-autonomy.md
+│   │   └── ecosystem-integration.md
+│   │
+│   ├── decisions/
+│   │   ├── README.md
+│   │   └── ADR-0001-research-first.md
+│   │
+│   └── references/
+│       └── README.md
+│
+├── research/
+│   ├── README.md
+│   ├── biomimicry/
+│   │   ├── README.md
+│   │   ├── cardiac-automatism.md
+│   │   ├── electrical-conduction.md
+│   │   └── biological-regulation.md
+│   │
+│   ├── energy-conversion/
+│   │   ├── README.md
+│   │   ├── energy-conservation.md
+│   │   ├── electromagnetic-induction.md
+│   │   ├── energy-sources.md
+│   │   └── efficiency-and-losses.md
+│   │
+│   ├── energy-storage/
+│   │   ├── README.md
+│   │   ├── battery-technologies.md
+│   │   └── charge-management.md
+│   │
+│   └── control-systems/
+│       ├── README.md
+│       ├── oscillation.md
+│       ├── feedback-loops.md
+│       └── fault-tolerance.md
+│
+├── prototypes/
+│   └── bioenergy-core-v1/
+│       ├── README.md
+│       ├── concept.md
+│       ├── objectives.md
+│       ├── hypotheses.md
+│       ├── requirements.md
+│       ├── system-design.md
+│       ├── experimental-plan.md
+│       ├── acceptance-criteria.md
+│       ├── bill-of-materials.md
+│       ├── risk-register.md
+│       └── future-work.md
+│
+├── hardware/
+│   ├── README.md
+│   ├── schematics/
+│   ├── mechanical/
+│   ├── electronics/
+│   └── sensors/
+│
+├── firmware/
+│   ├── README.md
+│   ├── architecture.md
+│   └── esp32/
+│
+├── simulation/
+│   ├── README.md
+│   ├── energy-models/
+│   ├── control-models/
+│   └── datasets/
+│
+├── telemetry/
+│   ├── README.md
+│   ├── measurement-model.md
+│   ├── event-model.md
+│   └── integration.md
+│
+├── safety/
+│   ├── README.md
+│   ├── electrical-safety.md
+│   ├── mechanical-safety.md
+│   ├── battery-safety.md
+│   ├── fail-safe-design.md
+│   └── experimental-safety.md
+│
+├── experiments/
+│   ├── README.md
+│   ├── templates/
+│   │   └── experiment-template.md
+│   └── results/
+│
+├── tests/
+│   ├── README.md
+│   ├── hardware/
+│   ├── firmware/
+│   └── simulation/
+│
+└── .github/
+    ├── ISSUE_TEMPLATE/
+    │   ├── research-question.md
+    │   ├── hypothesis.md
+    │   ├── experiment.md
+    │   └── safety-concern.md
+    └── pull_request_template.md
+```
+
+Adapter cette arborescence lorsque nécessaire.
+
+Les dossiers qui seraient autrement vides doivent contenir un README expliquant leur responsabilité future.
+
+Éviter de créer des dizaines de fichiers vides sans valeur documentaire.
+
+## 11. README principal
+
+Le README doit présenter le laboratoire comme une initiative de recherche scientifique et d'ingénierie expérimentale.
+
+Il doit contenir :
+
+- L'image de couverture.
+- Le nom et la signature du laboratoire.
+- La mission.
+- L'origine biomimétique du concept.
+- Les principes scientifiques.
+- L'architecture conceptuelle.
+- Le premier prototype envisagé.
+- La place du laboratoire dans OpenG7.
+- L'état actuel du projet.
+- La feuille de route.
+- Les limites scientifiques.
+- Les avertissements de sécurité.
+- Les liens vers la documentation.
+- Les modalités de contribution.
+
+Privilégier une présentation internationale en anglais pour le README principal et prévoir une documentation française pour préserver la réflexion fondatrice.
+
+Indiquer explicitement :
+
+**Project status: Concept and research foundation — No validated physical prototype yet.**
+
+## 12. Documentation du premier prototype
+
+Le dossier `prototypes/bioenergy-core-v1/` doit permettre de comprendre et de reprendre le premier projet expérimental indépendamment du reste du dépôt.
+
+Documenter les composants potentiels :
+
+- Source énergétique externe.
+- Générateur électromagnétique ou autre convertisseur.
+- Aimants et bobines lorsque pertinents.
+- Circuit de conditionnement électrique.
+- Contrôleur de charge compatible.
+- Batterie protégée.
+- Microcontrôleur.
+- Capteurs de tension.
+- Capteurs de courant.
+- Capteurs de température.
+- Instruments de mesure.
+- Interface locale de diagnostic.
+- Passerelle de télémétrie.
+
+Ces composants constituent des candidats à étudier, et non une nomenclature validée.
+
+Dans `bill-of-materials.md`, prévoir les colonnes suivantes :
+
+- Composant.
+- Fonction.
+- Caractéristiques recherchées.
+- Référence candidate.
+- Compatibilité.
+- Coût estimé.
+- Risques.
+- Statut de validation.
+
+Ne pas inventer de références commerciales ni de prix.
+
+## 13. Hypothèses de recherche
+
+Documenter notamment les hypothèses suivantes :
+
+### H1 — Conversion énergétique
+
+Une source mécanique externe peut être transformée en une quantité mesurable d'énergie électrique exploitable.
+
+### H2 — Régulation locale
+
+Un mécanisme local de commande peut réguler certains paramètres du système indépendamment d'une connexion cloud.
+
+### H3 — Stockage
+
+L'énergie produite peut être stockée dans une batterie à l'aide d'un système de charge compatible et correctement protégé.
+
+### H4 — Autonomie instrumentale
+
+Selon le bilan énergétique réel, la machine pourrait alimenter une partie de ses propres instruments de mesure et de régulation.
+
+### H5 — Observabilité
+
+Les mesures électriques et thermiques peuvent être exploitées pour produire une représentation temporelle de l'activité de la machine.
+
+### H6 — Supervision distante
+
+Une passerelle de télémétrie pourrait transmettre des observations à une plateforme OpenG7 sans compromettre l'autonomie locale.
+
+Pour chaque hypothèse, documenter :
+
+- La justification.
+- Les préconditions.
+- Les variables.
+- Le protocole expérimental envisagé.
+- Les instruments nécessaires.
+- Les critères de validation.
+- Les critères de réfutation.
+- Les limites.
+- Le statut actuel.
+
+Toutes les hypothèses initiales doivent être identifiées comme non testées.
+
+## 14. Mesures et bilan énergétique
+
+Créer un modèle documentaire des mesures à collecter lors des futures expérimentations.
+
+Inclure notamment :
+
+| Mesure | Unité |
+|---|---|
+| Tension | V |
+| Courant | A |
+| Puissance | W |
+| Énergie | Wh ou J |
+| Température | °C |
+| Fréquence | Hz |
+| Vitesse de rotation | tr/min |
+| Couple mécanique | N·m |
+| Rendement | % |
+| État de charge de la batterie | % |
+
+Documenter les principes de calcul :
+
+```text
+Puissance électrique instantanée :
+
+P(t) = V(t) × I(t)
+
+Énergie :
+
+E = intégrale de P(t) sur la durée
+
+Rendement :
+
+η = Énergie utile en sortie / Énergie fournie en entrée
+```
+
+Préciser les limites de ces formules selon le type de signal et de système mesuré.
+
+Pour les systèmes à courant alternatif, considérer les formes d'onde, les valeurs efficaces et la puissance active lorsque pertinentes.
+
+Le bilan devra distinguer :
+
+- L'énergie externe reçue.
+- L'énergie électrique générée.
+- L'énergie consommée par la régulation.
+- L'énergie consommée par la télémétrie.
+- L'énergie stockée.
+- L'énergie délivrée à une charge.
+- Les pertes.
+
+Ne jamais confondre une tension mesurable avec une production énergétique utile.
+
+## 15. Sécurité expérimentale
+
+Préparer une documentation de sécurité avant toute fabrication.
+
+Le premier démonstrateur devra privilégier :
+
+- La basse tension.
+- Des sources limitées en courant.
+- Des modules éprouvés.
+- Des batteries protégées.
+- Des systèmes de charge compatibles.
+- Des protections électriques appropriées.
+- Une surveillance thermique.
+- Des protections mécaniques.
+- Un arrêt sécuritaire.
+- Des procédures d'essai documentées.
+
+Étudier les risques associés :
+
+- Courts-circuits.
+- Surchauffe.
+- Surcharge des batteries.
+- Inversion de polarité.
+- Défaillance des capteurs.
+- Pièces mobiles.
+- Aimants puissants.
+- Défaillance de la régulation.
+- Perte de communication.
+- Commandes non autorisées.
+
+Ne pas produire de schéma présenté comme prêt à fabriquer sans validation technique appropriée.
+
+Aucune expérimentation sur des organismes vivants n'est prévue dans le périmètre initial.
+
+Le biomimétisme constitue ici une source d'inspiration conceptuelle.
+
+## 16. Intégration future à l'écosystème OpenG7
+
+Documenter les relations potentielles avec les autres projets :
+
+### openg7-funding-platform
+
+Mobilisation et traçabilité des ressources susceptibles de financer les activités de recherche et de prototypage.
+
+### openg7-agent-runtime
+
+Capacités éventuelles de supervision intelligente, de diagnostic et d'assistance.
+
+### openg7-knowledge-core
+
+Capitalisation des connaissances scientifiques et expérimentales.
+
+### openg7-model-gateway
+
+Accès éventuel à des modèles d'intelligence artificielle pour l'analyse des observations.
+
+### openg7-ai-policy-engine
+
+Gouvernance éventuelle des actions assistées ou automatisées.
+
+### openg7-ai-evals
+
+Évaluation des capacités d'analyse et de diagnostic assistées par IA.
+
+Ces intégrations représentent des orientations futures.
+
+Ne pas introduire de dépendances techniques envers ces dépôts à ce stade.
+
+Le laboratoire doit rester indépendant et pouvoir évoluer à son propre rythme.
+
+## 17. Supervision physique des machines
+
+À terme, une machine expérimentale pourrait être représentée dans une interface inspirée de la Salle des moteurs intelligents.
+
+Elle pourrait communiquer :
+
+- Son identité.
+- Son état de fonctionnement.
+- Sa tension.
+- Son courant.
+- Sa température.
+- Sa production électrique.
+- Son énergie stockée.
+- Ses anomalies.
+- Ses dépendances.
+- Ses observations datées.
+
+Étudier conceptuellement la notion de jumeau numérique.
+
+Distinguer :
+
+- L'état physique réellement observé.
+- L'état estimé.
+- L'état simulé.
+- L'état inconnu.
+- L'état commandé.
+- L'état confirmé après une commande.
+
+Ne pas créer maintenant de tableau de bord, de serveur IoT ou d'intégration frontend.
+
+## 18. Méthodologie scientifique
+
+Créer un modèle réutilisable de rapport expérimental.
+
+Chaque expérience devra pouvoir documenter :
+
+- Son identifiant.
+- Sa date.
+- Son objectif.
+- Son hypothèse.
+- Le matériel utilisé.
+- Les conditions initiales.
+- Le protocole.
+- Les risques.
+- Les observations brutes.
+- Les mesures.
+- Les incertitudes.
+- Les résultats.
+- Les anomalies.
+- L'interprétation.
+- Les limites.
+- La conclusion.
+- Les prochaines étapes.
+
+Préserver également les expériences échouées ou les hypothèses réfutées.
+
+Un résultat négatif constitue une connaissance utile.
+
+Ne pas inventer de résultats expérimentaux pour compléter les documents.
+
+Les modèles de rapports doivent rester vides de résultats réels tant qu'aucune expérience n'a été exécutée.
+
+## 19. Registre des questions ouvertes
+
+Créer `docs/open-questions.md`.
+
+Y documenter les questions qui permettront d'orienter les recherches futures :
+
+- Quelle source énergétique privilégier pour le premier démonstrateur ?
+- Quel mécanisme de conversion serait le plus simple à instrumenter ?
+- Une architecture oscillante présente-t-elle un avantage par rapport à une architecture rotative ?
+- Quelle puissance minimale serait nécessaire pour alimenter les instruments ?
+- Quelle technologie de stockage serait adaptée ?
+- Comment mesurer précisément le bilan énergétique ?
+- Quel contrôleur local serait approprié ?
+- Quels mécanismes de protection seraient nécessaires ?
+- Quelle serait la meilleure méthode de simulation ?
+- Comment démontrer une autonomie instrumentale réelle ?
+- Quel périmètre d'intégration avec OpenG7 serait pertinent ?
+
+Ne pas forcer des décisions prématurées.
+
+## 20. Feuille de route
+
+Documenter une progression incrémentale.
+
+### Phase 0 — Fondation documentaire
+
+- Initialiser le dépôt.
+- Formaliser la vision.
+- Documenter les principes scientifiques.
+- Établir les hypothèses.
+- Identifier les risques.
+- Préparer les futures expérimentations.
+
+### Phase 1 — Recherche scientifique
+
+- Étudier les sources d'énergie.
+- Étudier les mécanismes de conversion.
+- Comparer les architectures possibles.
+- Identifier les composants candidats.
+- Documenter les références scientifiques vérifiables.
+
+### Phase 2 — Modélisation et simulation
+
+- Modéliser les flux énergétiques.
+- Modéliser les pertes.
+- Étudier les boucles de régulation.
+- Évaluer les hypothèses.
+
+### Phase 3 — Démonstrateur physique
+
+- Concevoir un prototype basse tension.
+- Valider les protections.
+- Assembler les composants retenus.
+- Instrumenter la machine.
+
+### Phase 4 — Validation expérimentale
+
+- Mesurer la conversion énergétique.
+- Mesurer les pertes.
+- Étudier la charge de la batterie.
+- Évaluer la stabilité.
+- Tester les mécanismes de protection.
+
+### Phase 5 — Intelligence embarquée
+
+- Introduire la régulation locale.
+- Développer la télémétrie.
+- Étudier la détection d'anomalies.
+- Évaluer l'autonomie instrumentale.
+
+### Phase 6 — Infrastructure connectée
+
+- Étudier la supervision distante.
+- Définir les contrats de télémétrie.
+- Envisager un jumeau numérique.
+- Étudier l'intégration avec OpenG7.
+
+Seule la phase 0 doit être réalisée maintenant.
+
+Aucune échéance artificielle ne doit être introduite.
+
+## 21. Instructions permanentes aux agents de développement
+
+Créer un fichier `AGENTS.md` permettant aux futurs agents de reprendre correctement le projet.
+
+Ce fichier doit préciser :
+
+- La mission du laboratoire.
+- Son état d'avancement.
+- Les principes scientifiques non négociables.
+- La distinction entre hypothèse et fait démontré.
+- Les exigences de sécurité.
+- La méthodologie expérimentale.
+- Les conventions documentaires.
+- L'obligation de tracer les décisions.
+- L'interdiction d'inventer des résultats.
+- L'interdiction d'introduire prématurément des dépendances.
+- La nécessité de préserver l'indépendance du laboratoire.
+- L'obligation de consulter la documentation existante avant de proposer une nouvelle architecture.
+
+Toute affirmation scientifique importante devra être associée à une référence vérifiable ou identifiée comme hypothèse.
+
+Ne pas inventer de publications scientifiques, de DOI ou de références bibliographiques.
+
+## 22. État de reprise du projet
+
+Créer `docs/project-status.md` comme point d'entrée pour une reprise ultérieure.
+
+Il devra contenir :
+
+- La phase actuellement atteinte.
+- Les documents disponibles.
+- Les décisions prises.
+- Les hypothèses non testées.
+- Les décisions encore ouvertes.
+- Les risques identifiés.
+- Les travaux volontairement reportés.
+- Les dépendances éventuelles.
+- Les prochaines actions recommandées.
+
+L'objectif est qu'un humain ou un agent de développement puisse reprendre le projet dans plusieurs mois sans devoir reconstruire le contexte depuis des conversations externes.
+
+## 23. Licence et propriété intellectuelle
+
+Ne pas sélectionner arbitrairement une licence logicielle ou matérielle.
+
+Documenter les décisions qui devront éventuellement être prises concernant :
+
+- Le logiciel.
+- Le firmware.
+- Les schémas électroniques.
+- Les conceptions mécaniques.
+- Les données expérimentales.
+- Les publications scientifiques.
+- Les contributions externes.
+- La propriété intellectuelle.
+
+Vérifier si une politique de licence existe déjà à l'échelle de l'organisation OpenG7.
+
+En l'absence de décision explicite, laisser ce choix ouvert.
+
+## 24. Contraintes d'implémentation immédiate
+
+Pour cette première intervention :
+
+- Créer les dossiers.
+- Créer les fichiers documentaires.
+- Rédiger les documents fondateurs.
+- Ajouter les diagrammes conceptuels.
+- Préparer les modèles expérimentaux.
+- Préparer les conventions de contribution.
+- Documenter les décisions et les questions ouvertes.
+
+Ne pas :
+
+- Installer de dépendances inutiles.
+- Créer une application Angular.
+- Créer une API.
+- Créer une base de données.
+- Configurer un environnement Docker.
+- Développer du firmware opérationnel.
+- Acheter du matériel.
+- Déployer une infrastructure.
+- Fabriquer un prototype.
+- Inventer des mesures expérimentales.
+- Présenter une hypothèse comme une découverte validée.
+
+Nous construisons actuellement le patrimoine intellectuel et documentaire du laboratoire, pas son infrastructure de production.
+
+## 25. Livrables attendus
+
+À la fin de cette intervention, présenter :
+
+1. L'arborescence créée.
+2. Les documents fondateurs rédigés.
+3. Les diagrammes conceptuels.
+4. Les hypothèses scientifiques documentées.
+5. Les décisions architecturales initiales.
+6. Les risques et limites identifiés.
+7. Les questions ouvertes.
+8. Les prochaines étapes recommandées.
+9. Les décisions nécessitant une validation humaine.
+10. Les travaux volontairement reportés.
+
+## Principe fondateur
+
+Observer la nature pour comprendre ses principes.
+
+Transformer ces connaissances en hypothèses d'ingénierie.
+
+Transformer ces hypothèses en expériences.
+
+Transformer les expériences en connaissances vérifiables.
+
+Transformer les connaissances en capacités physiques utiles.
+
+**OpenG7 BioEnergy Lab — From digital intelligence to physical intelligence.**
