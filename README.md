@@ -1,5 +1,3 @@
-# OpenG7 Project Template
-
 # OpenG7 BioEnergy Lab
 
 ![OpenG7 BioEnergy Lab — conceptual illustration of a biomimetic energy research laboratory](docs/cover.png)
